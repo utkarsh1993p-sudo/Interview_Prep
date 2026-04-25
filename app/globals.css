@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #0B1929;
+    --foreground: #F0F4F8;
+  }
+
+  body {
+    @apply bg-navy text-slate-100 antialiased;
+  }
+
+  * {
+    @apply border-navy-border;
+  }
+}
+
+@layer utilities {
+  .text-gradient-gold {
+    @apply bg-gradient-to-r from-gold-light via-gold to-gold-dark bg-clip-text text-transparent;
+  }
+
+  .card-glass {
+    @apply bg-navy-light/60 border border-navy-border backdrop-blur-sm;
+  }
+}
